@@ -2,8 +2,8 @@
 
 A console-based (no GUI) DSA Lab project in **Python** that simulates how a web browser manages its tabs and page history.
 
-- **Author:** <Your Prashant chorasiya>
-- **Roll No.:** <Your 25EACAD083>
+- **Author:** Prashant chorasiya
+- **Roll No.:** 25EACAD083
 - **Course:** B.Tech (AI & Data Science), DSA Lab
 - **Language:** Python 3
 
